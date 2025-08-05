@@ -1,0 +1,23 @@
+# Python/uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.uv_cache/
+
+# Node.js/pnpm
+node_modules/
+dist/
+dist-ssr/
+*.local
+.output/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
